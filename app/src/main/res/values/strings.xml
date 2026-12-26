@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Etanol ou Gasolina</string>
+    <string-array name="veiculos">
+        <item>Carro popular (47 L)</item>
+        <item>Sedan (55 L)</item>
+        <item>SUV (60 L)</item>
+        <item>Moto (14 L)</item>
+    </string-array>
+</resources>
